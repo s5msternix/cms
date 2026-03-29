@@ -137,3 +137,14 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Rust
+target/
+Cargo.lock
+
+# Uploads
+uploads/
+
+# SSL certs
+backend/certs/*.pem
+backend/certs/*.key
